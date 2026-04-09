@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Clases\fa-nrc\se3-c\bin\Debug\se3-c.exe.config
+C:\Users\UPN\Desktop\Clases\fa-nrc\se3-c\bin\Debug\se3-c.exe
+C:\Users\UPN\Desktop\Clases\fa-nrc\se3-c\bin\Debug\se3-c.pdb
+C:\Users\UPN\Desktop\Clases\fa-nrc\se3-c\obj\Debug\se3-c.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Clases\fa-nrc\se3-c\obj\Debug\se3-c.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Clases\fa-nrc\se3-c\obj\Debug\se3-c.exe
+C:\Users\UPN\Desktop\Clases\fa-nrc\se3-c\obj\Debug\se3-c.pdb
+C:\Users\UPN\Desktop\Clases\fa-nrc\se3-c\obj\Debug\se3-c.exe.config
